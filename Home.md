@@ -6,6 +6,8 @@
 4. Карпушкин Глеб Олегович
 ## Документация к проекту
 ### Структура GIT:
+![alt](https://s10.iimage.su/s/02/geCbHNLxjTzcjTDgOYXQS1WwBpUUDqJQNbXtGhjly.png)
+
 Ответственный за Git: .
 Основные ветки:
 | Ветка | Назначение | Ответственные |
