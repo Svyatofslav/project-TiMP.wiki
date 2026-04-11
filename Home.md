@@ -38,8 +38,12 @@
 Такая структура упрощает командную работу, минимизирует конфликты и обеспечивает контроль качества на каждом этапе.
 ### Диаграмма классов для сервера и клиента:
 <img width="1451" height="721" alt="Полная диаграмма классов" src="https://github.com/user-attachments/assets/4b482f50-ded7-4af3-941f-5d128b24892d" />
+
 ### Use-case диаграмма:
+
+
 ### Стратегии тестирования:
+
 [Стратегия тестирования + TextCase](https://docs.google.com/spreadsheets/d/1Ha5x2S0T3sot12Ymb9z-EpfKr3DWMHvPpZp-hfg8ibQ/edit?gid=0#gid=0)
 
 ## Прогресс в работе
