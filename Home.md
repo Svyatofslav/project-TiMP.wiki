@@ -6,7 +6,7 @@
 4. Карпушкин Глеб Олегович
 ## Документация к проекту
 ### Структура GIT:
-<img width="1147" height="542" alt="диаграмма классов drawio" src="https://github.com/user-attachments/assets/f0d1d9e1-c523-46db-827d-799f455192fc" />
+<img width="1043" height="398" alt="git_struct" src="https://github.com/user-attachments/assets/44d9d51d-16cd-42f5-9e99-e75fd8e1d140" />
 
 Ответственный за Git: .
 Основные ветки:
