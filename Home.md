@@ -40,7 +40,8 @@
 <img width="1372" height="3291" alt="Frontend 2 0" src="https://github.com/user-attachments/assets/bc4e6a58-692a-4f43-b220-b1b25100fecd" />
 
 ### Use-case диаграмма:
-<img width="1371" height="3291" alt="Frontend 2 1" src="https://github.com/user-attachments/assets/558bdd7d-6dd8-4488-8777-c961b06bc36c" />
+
+<img width="1371" height="3291" alt="Frontend 2 1" src="https://github.com/user-attachments/assets/f94e43d2-d4a6-4a57-a799-f42405bff1f8" />
 
 ### Стратегии тестирования:
 
