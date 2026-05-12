@@ -37,7 +37,7 @@
 
 Такая структура упрощает командную работу, минимизирует конфликты и обеспечивает контроль качества на каждом этапе.
 ### Диаграмма классов для сервера и клиента:
-<img width="2425" height="1741" alt="Frontend 1 3" src="https://github.com/user-attachments/assets/f9a9778e-a123-4e4c-9698-4f790219037e" />
+<img width="1372" height="3291" alt="Frontend 2 0" src="https://github.com/user-attachments/assets/bc4e6a58-692a-4f43-b220-b1b25100fecd" />
 
 ### Use-case диаграмма:
 <img width="1063" height="1011" alt="use-case_(timp)" src="https://github.com/user-attachments/assets/acde4dec-efee-49cb-bfe0-a2bfb5eb4a0f" />
