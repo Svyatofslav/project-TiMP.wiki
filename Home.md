@@ -44,7 +44,7 @@
 
 ### Стратегии тестирования:
 
-[Стратегия тестирования + TextCase](https://docs.google.com/spreadsheets/d/1Ha5x2S0T3sot12Ymb9z-EpfKr3DWMHvPpZp-hfg8ibQ/edit?gid=0#gid=0)
+[Стратегия тестирования + TextCase](https://docs.google.com/spreadsheets/d/1YoBJ_RtmGwdD8TOfWY6rYRNmXPJDed3tupsMBlgeCbo/edit?usp=sharing)
 
 ## Прогресс в работе
 
